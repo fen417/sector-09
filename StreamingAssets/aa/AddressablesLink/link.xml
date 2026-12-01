@@ -1,0 +1,166 @@
+<linker>
+  <assembly fullname="SECTOR09.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Sector09.Campaign.CampaignContent" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM01" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM02" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM03" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM03Panel" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM04" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM04Aircraft" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM05" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM05Gate" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignM05Tanker" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignSoldier" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignTank" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignWeapons" preserve="all" />
+    <type fullname="Sector09.CapturePoint" preserve="all" />
+    <type fullname="Sector09.CombatBot" preserve="all" />
+    <type fullname="Sector09.CombatEffects" preserve="all" />
+    <type fullname="Sector09.CombatHealth" preserve="all" />
+    <type fullname="Sector09.CombatProjectiles" preserve="all" />
+    <type fullname="Sector09.EstateDeploymentHud" preserve="all" />
+    <type fullname="Sector09.EstateEquipment" preserve="all" />
+    <type fullname="Sector09.EstateLoadouts" preserve="all" />
+    <type fullname="Sector09.HarborWater" preserve="all" />
+    <type fullname="Sector09.LagunaHud" preserve="all" />
+    <type fullname="Sector09.LagunaLoot" preserve="all" />
+    <type fullname="Sector09.LagunaShooter" preserve="all" />
+    <type fullname="Sector09.LagunaTdm" preserve="all" />
+    <type fullname="Sector09.LegacyMapObject" preserve="all" />
+    <type fullname="Sector09.MapBoundary" preserve="all" />
+    <type fullname="Sector09.MapDefinition" preserve="all" />
+    <type fullname="Sector09.Network.OnlineMatchScene" preserve="all" />
+    <type fullname="Sector09.Network.OnlineMatchVisuals" preserve="all" />
+    <type fullname="Sector09.Network.OnlineVehicleSeats" preserve="all" />
+    <type fullname="Sector09.PlayerSpawnPoint" preserve="all" />
+    <type fullname="Sector09.PracticeRifle" preserve="all" />
+    <type fullname="Sector09.QuarryVehicleBots" preserve="all" />
+    <type fullname="Sector09.TrialDriver" preserve="all" />
+    <type fullname="Sector09.VehicleCrew" preserve="all" />
+    <type fullname="Sector09.VehicleGunner" preserve="all" />
+    <type fullname="Sector09.VehicleTrialRig" preserve="all" />
+    <type fullname="Sector09.VillageCombat" preserve="all" />
+    <type fullname="Sector09.VillageConquest" preserve="all" />
+    <type fullname="Sector09.VillageConquestHud" preserve="all" />
+    <type fullname="Sector09.VillageExplorer" preserve="all" />
+    <type fullname="Sector09.WeaponDefinition" preserve="all" />
+    <type fullname="Sector09.WeaponDefinition/Parameters" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.VehicleCrew/Seat" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignContent/Recording" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignM04/Enemy" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignWeapons/Weapon" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.LagunaLoot/Rack" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.PickupWeapon" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.EstateLoadouts/Kit" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.QuarryVehicleBots/Plan" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.QuarryVehicleBots/Route" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.VehicleGunner/Weapon" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignM03/Sector" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignM01/AssetAt" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.ResourceProviders.NativeContentAssetListProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Cinemachine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Unity.Cinemachine.CinemachineBrain" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineCamera" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineShot" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineTrack" preserve="all" />
+    <type fullname="Unity.Cinemachine.CameraTarget" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBlendDefinition" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBrain/LensModeOverrideSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.LensSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.LensSettings/PhysicalSettings" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.PrioritySettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.IAssetBundleResource" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneInstance" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Timeline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Timeline.AnimationTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.MarkerList" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset/EditorSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineClip" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AI.NavMeshAgent" preserve="all" />
+    <type fullname="UnityEngine.AI.NavMeshData" preserve="all" />
+    <type fullname="UnityEngine.AI.NavMeshObstacle" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AvatarMask" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LODGroup" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Rect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.ExposedReference`1" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Quaternion" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.CharacterController" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TerrainModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Terrain" preserve="all" />
+    <type fullname="UnityEngine.TerrainData" preserve="all" />
+    <type fullname="UnityEngine.TerrainLayer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TerrainPhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.TerrainCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+</linker>
