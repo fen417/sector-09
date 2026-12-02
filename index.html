@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="ru">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | SECTOR 09</title>
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
-    <link rel="stylesheet" href="TemplateData/style.css">
+    <title>SECTOR 09</title>
+    <link rel="icon" type="image/png" href="TemplateData/sector09-icon.png">
+    <link rel="stylesheet" href="TemplateData/style.css?v=Web-20261202-214956-322.loader">
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
         <div id="unity-loading-container">
+          <img id="sector09-loading-art" src="TemplateData/sector09-splash.png" alt="SECTOR 09">
           <div id="unity-loading-bar">
-            <div id="unity-logo"></div>
+            
             <div id="unity-progress-bar-empty">
               <div id="unity-progress-bar-full"></div>
             </div>
@@ -22,7 +23,7 @@
       </div>
       <div id="unity-warning"> </div>
       <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
+        
         <div id="unity-fullscreen-button"></div>
         <div id="unity-build-title">SECTOR 09</div>
       </div>
@@ -57,12 +58,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Web-20261202-164940-154.loader.js";
+      var loaderUrl = buildUrl + "/Web-20261202-214956-322.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Web-20261202-164940-154.data.unityweb",
-        frameworkUrl: buildUrl + "/Web-20261202-164940-154.framework.js.unityweb",
-        codeUrl: buildUrl + "/Web-20261202-164940-154.wasm.unityweb",
+        dataUrl: buildUrl + "/Web-20261202-214956-322.data.unityweb",
+        frameworkUrl: buildUrl + "/Web-20261202-214956-322.framework.js.unityweb",
+        codeUrl: buildUrl + "/Web-20261202-214956-322.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -131,9 +132,10 @@
             loadingContainer.style.display = "block";
             progressBarFull.style.width = 100 * progress + "%";
           } else {
-            loadingContainer.style.display = "none";
+            progressBarFull.style.width = "100%";
           }
         }).then((unityInstance) => {
+                loadingContainer.style.display = "none";
                 document.querySelector("#unity-fullscreen-button").onclick = () => {
                   unityInstance.SetFullscreen(1);
                 };
