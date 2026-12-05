@@ -18,6 +18,7 @@
     <type fullname="Sector09.CombatEffects" preserve="all" />
     <type fullname="Sector09.CombatHealth" preserve="all" />
     <type fullname="Sector09.CombatProjectiles" preserve="all" />
+    <type fullname="Sector09.EnvironmentDetailGroup" preserve="all" />
     <type fullname="Sector09.EstateDeploymentHud" preserve="all" />
     <type fullname="Sector09.EstateEquipment" preserve="all" />
     <type fullname="Sector09.EstateLoadouts" preserve="all" />

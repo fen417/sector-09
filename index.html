@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>SECTOR 09</title>
     <link rel="icon" type="image/png" href="TemplateData/sector09-icon.png">
-    <link rel="stylesheet" href="TemplateData/style.css?v=Web-20261202-214956-322.loader">
+    <link rel="stylesheet" href="TemplateData/style.css?v=Web-20261205-092652-463.loader">
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -58,12 +58,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Web-20261202-214956-322.loader.js";
+      var loaderUrl = buildUrl + "/Web-20261205-092652-463.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Web-20261202-214956-322.data.unityweb",
-        frameworkUrl: buildUrl + "/Web-20261202-214956-322.framework.js.unityweb",
-        codeUrl: buildUrl + "/Web-20261202-214956-322.wasm.unityweb",
+        dataUrl: buildUrl + "/Web-20261205-092652-463.data.unityweb",
+        frameworkUrl: buildUrl + "/Web-20261205-092652-463.framework.js.unityweb",
+        codeUrl: buildUrl + "/Web-20261205-092652-463.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -123,14 +123,43 @@
 
       var script = document.createElement("script");
       script.src = loaderUrl;
-      script.onload = () => {
+      script.onload = async () => {
         const loadingContainer = document.querySelector("#unity-loading-container");
         const progressBarFull = document.querySelector("#unity-progress-bar-full");
 
+
+        // GitHub limits individual files to 100 MiB. Reassemble the original
+        // compressed data in order for the Unity loader.
+        const dataParts = [["Build/Web-20261205-092652-463.data.unityweb.part1", 50331648], ["Build/Web-20261205-092652-463.data.unityweb.part2", 50331648], ["Build/Web-20261205-092652-463.data.unityweb.part3", 27156023]];
+        const bytesLoaded = dataParts.map(() => 0);
+        let dataBlobUrl;
+        try {
+          const chunks = await Promise.all(dataParts.map(async ([url, size], index) => {
+            const response = await fetch(url);
+            if (!response.ok) throw new Error("HTTP " + response.status + " " + url);
+            const content = [];
+            const reader = response.body.getReader();
+            for (;;) {
+              const {done, value} = await reader.read();
+              if (done) break;
+              content.push(value);
+              bytesLoaded[index] += value.byteLength;
+              progressBarFull.style.width = (45 * bytesLoaded.reduce((a, b) => a + b, 0) / 127819319) + "%";
+            }
+            if (bytesLoaded[index] !== size) throw new Error("Incomplete game data: " + url);
+            return new Blob(content);
+          }));
+          dataBlobUrl = URL.createObjectURL(new Blob(chunks, {type: "application/octet-stream"}));
+          config.dataUrl = dataBlobUrl;
+          config.cacheControl = (url) => url.endsWith(".bundle") ? "must-revalidate" : "no-store";
+        } catch (error) {
+          unityShowBanner("Не удалось загрузить данные игры. Обновите страницу. " + error.message, "error");
+          return;
+        }
         createUnityInstance(canvas, config, (progress) => {
           if (progress < 1) {
             loadingContainer.style.display = "block";
-            progressBarFull.style.width = 100 * progress + "%";
+            progressBarFull.style.width = (45 + 55 * progress) + "%";
           } else {
             progressBarFull.style.width = "100%";
           }
@@ -142,7 +171,7 @@
 
               }).catch((message) => {
                 alert(message);
-              });
+              }).finally(() => URL.revokeObjectURL(dataBlobUrl));
             };
 
       document.body.appendChild(script);
