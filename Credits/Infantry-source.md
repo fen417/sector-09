@@ -13,3 +13,9 @@
 | Клипы `mocap_*` | Ian Mason, Sebastian Starke и Taku Komura, [100STYLE Dataset](https://zenodo.org/records/8127870) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Из исходных захватов выделены циклы Swat/Crouched, замкнуты и перенесены на оба скелета |
 
 Атрибуция не подразумевает участия или одобрения проекта авторами.
+
+## Пехота Unity 0.5.0
+
+В Unity используются предоставленные для проекта модели Tactical Guardian и Desert Sentinel. Для них подготовлены новые варианты формы классов, уровни детализации, руки от первого лица и привязки к игровым скелетам.
+
+Часть анимаций, включая прицеливание, перезарядку и реакцию на попадание, адаптирована из [Human Soldier Animations FREE, Kevin Iglesias](https://kevdev.itch.io/human-soldier-animations-free). В движении также используются циклы [100STYLE Dataset](https://zenodo.org/records/8127870) с указанной выше атрибуцией.

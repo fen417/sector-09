@@ -7,12 +7,11 @@
     <type fullname="Sector09.Campaign.CampaignM03Panel" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignM04" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignM04Aircraft" preserve="all" />
-    <type fullname="Sector09.Campaign.CampaignM05" preserve="all" />
-    <type fullname="Sector09.Campaign.CampaignM05Gate" preserve="all" />
-    <type fullname="Sector09.Campaign.CampaignM05Tanker" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignSoldier" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignTank" preserve="all" />
+    <type fullname="Sector09.Campaign.CampaignTunnel" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignWeapons" preserve="all" />
+    <type fullname="Sector09.Campaign.TunnelDoor" preserve="all" />
     <type fullname="Sector09.CapturePoint" preserve="all" />
     <type fullname="Sector09.CombatBot" preserve="all" />
     <type fullname="Sector09.CombatEffects" preserve="all" />
@@ -36,6 +35,7 @@
     <type fullname="Sector09.PlayerSpawnPoint" preserve="all" />
     <type fullname="Sector09.PracticeRifle" preserve="all" />
     <type fullname="Sector09.QuarryVehicleBots" preserve="all" />
+    <type fullname="Sector09.StaticSceneryInstances" preserve="all" />
     <type fullname="Sector09.TrialDriver" preserve="all" />
     <type fullname="Sector09.VehicleCrew" preserve="all" />
     <type fullname="Sector09.VehicleGunner" preserve="all" />
@@ -50,6 +50,9 @@
     <type fullname="Sector09.Campaign.CampaignContent/Recording" preserve="nothing" serialized="true" />
     <type fullname="Sector09.Campaign.CampaignM04/Enemy" preserve="nothing" serialized="true" />
     <type fullname="Sector09.Campaign.CampaignWeapons/Weapon" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.StaticSceneryInstances/Batch" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignTunnel/Route" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignTunnel/Wave" preserve="nothing" serialized="true" />
     <type fullname="Sector09.LagunaLoot/Rack" preserve="nothing" serialized="true" />
     <type fullname="Sector09.PickupWeapon" preserve="nothing" serialized="true" />
     <type fullname="Sector09.EstateLoadouts/Kit" preserve="nothing" serialized="true" />
@@ -75,8 +78,20 @@
     <type fullname="Unity.Cinemachine.LensSettings/PhysicalSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.PrioritySettings" preserve="nothing" serialized="true" />
   </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
+  </assembly>
   <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.Tonemapping" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
@@ -113,6 +128,7 @@
     <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
     <type fullname="UnityEngine.AudioClip" preserve="all" />
     <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioReverbZone" preserve="all" />
     <type fullname="UnityEngine.AudioSource" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -138,6 +154,8 @@
     <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.ExposedReference`1" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Quaternion" preserve="nothing" serialized="true" />
   </assembly>

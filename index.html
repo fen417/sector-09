@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>SECTOR 09</title>
     <link rel="icon" type="image/png" href="TemplateData/sector09-icon.png">
-    <link rel="stylesheet" href="TemplateData/style.css?v=Web-20261205-092652-463.loader">
+    <link rel="stylesheet" href="TemplateData/style.css?v=Web-20261206-185513-801.loader">
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -58,12 +58,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Web-20261205-092652-463.loader.js";
+      var loaderUrl = buildUrl + "/Web-20261206-185513-801.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Web-20261205-092652-463.data.unityweb",
-        frameworkUrl: buildUrl + "/Web-20261205-092652-463.framework.js.unityweb",
-        codeUrl: buildUrl + "/Web-20261205-092652-463.wasm.unityweb",
+        dataUrl: buildUrl + "/Web-20261206-185513-801.data.unityweb",
+        frameworkUrl: buildUrl + "/Web-20261206-185513-801.framework.js.unityweb",
+        codeUrl: buildUrl + "/Web-20261206-185513-801.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -73,7 +73,7 @@
 
         companyName: "DefaultCompany",
         productName: "SECTOR 09",
-        productVersion: "0.1.0",
+        productVersion: "0.5.0",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -127,10 +127,9 @@
         const loadingContainer = document.querySelector("#unity-loading-container");
         const progressBarFull = document.querySelector("#unity-progress-bar-full");
 
-
         // GitHub limits individual files to 100 MiB. Reassemble the original
         // compressed data in order for the Unity loader.
-        const dataParts = [["Build/Web-20261205-092652-463.data.unityweb.part1", 50331648], ["Build/Web-20261205-092652-463.data.unityweb.part2", 50331648], ["Build/Web-20261205-092652-463.data.unityweb.part3", 27156023]];
+        const dataParts = [["Build/Web-20261206-185513-801.data.unityweb.part1",50331648],["Build/Web-20261206-185513-801.data.unityweb.part2",50331648],["Build/Web-20261206-185513-801.data.unityweb.part3",50331648],["Build/Web-20261206-185513-801.data.unityweb.part4",44908247]];
         const bytesLoaded = dataParts.map(() => 0);
         let dataBlobUrl;
         try {
@@ -144,7 +143,7 @@
               if (done) break;
               content.push(value);
               bytesLoaded[index] += value.byteLength;
-              progressBarFull.style.width = (45 * bytesLoaded.reduce((a, b) => a + b, 0) / 127819319) + "%";
+              progressBarFull.style.width = (45 * bytesLoaded.reduce((a, b) => a + b, 0) / 195903191) + "%";
             }
             if (bytesLoaded[index] !== size) throw new Error("Incomplete game data: " + url);
             return new Blob(content);
