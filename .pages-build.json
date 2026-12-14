@@ -1,0 +1,20 @@
+[
+  {
+    "sha256": "aefc2e74562daae0670107a68537aa5188a6e7ac79889e9b8ff98be6689c13c9",
+    "parts": [
+      "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_scenes_c_02m_01.unity_5fe6fac5e3b62a989520f5d587d29102.bundle.chunk-0",
+      "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_scenes_c_02m_01.unity_5fe6fac5e3b62a989520f5d587d29102.bundle.chunk-1"
+    ],
+    "path": "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_scenes_c_02m_01.unity_5fe6fac5e3b62a989520f5d587d29102.bundle",
+    "bytes": 106536038
+  },
+  {
+    "sha256": "3e3f23877d542b6143e7972d1c8b1b39f3b1984cf2715677e0fc05551fd18a64",
+    "parts": [
+      "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_sector09_scenes_campaign_m04nahar.unity_3004523ec4a579bcf628b7c438326de4.bundle.chunk-0",
+      "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_sector09_scenes_campaign_m04nahar.unity_3004523ec4a579bcf628b7c438326de4.bundle.chunk-1"
+    ],
+    "path": "StreamingAssets/aa/WebGL/s09scenes_scenes_assets_sector09_scenes_campaign_m04nahar.unity_3004523ec4a579bcf628b7c438326de4.bundle",
+    "bytes": 107586096
+  }
+]

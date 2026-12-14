@@ -1,0 +1,56 @@
+name: Publish Sector 09 WebGL
+on:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - name: Reassemble WebGL bundles and verify them
+        shell: python
+        run: |
+          import hashlib, json, pathlib, shutil
+          root = pathlib.Path.cwd()
+          site = root / '_site'
+          for name in ('Build', 'Credits', 'StreamingAssets', 'TemplateData', 'index.html', '.nojekyll'):
+              src = root / name
+              dst = site / name
+              if src.is_dir():
+                  shutil.copytree(src, dst)
+              else:
+                  dst.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy2(src, dst)
+          for entry in json.loads((root / '.pages-build.json').read_text()):
+              target = site / entry['path']
+              digest = hashlib.sha256()
+              with target.open('wb') as out:
+                  for part in entry['parts']:
+                      part = site / part
+                      with part.open('rb') as chunk:
+                          while data := chunk.read(1024 * 1024):
+                              digest.update(data)
+                              out.write(data)
+                      part.unlink()
+              assert digest.hexdigest() == entry['sha256'], target
+              assert target.stat().st_size == entry['bytes'], target
+          total = sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
+          assert total <= 1_000_000_000, total
+          print(f'Site: {total:,} bytes')
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

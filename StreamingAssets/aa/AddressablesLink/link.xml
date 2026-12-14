@@ -1,5 +1,6 @@
 <linker>
   <assembly fullname="SECTOR09.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Sector09.Campaign.CampaignC02M01" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignContent" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignM01" preserve="all" />
     <type fullname="Sector09.Campaign.CampaignM02" preserve="all" />
@@ -34,7 +35,9 @@
     <type fullname="Sector09.Network.OnlineVehicleSeats" preserve="all" />
     <type fullname="Sector09.PlayerSpawnPoint" preserve="all" />
     <type fullname="Sector09.PracticeRifle" preserve="all" />
+    <type fullname="Sector09.ProfilePreviewAssets" preserve="all" />
     <type fullname="Sector09.QuarryVehicleBots" preserve="all" />
+    <type fullname="Sector09.SpillwayPresentation" preserve="all" />
     <type fullname="Sector09.StaticSceneryInstances" preserve="all" />
     <type fullname="Sector09.TrialDriver" preserve="all" />
     <type fullname="Sector09.VehicleCrew" preserve="all" />
@@ -61,6 +64,8 @@
     <type fullname="Sector09.VehicleGunner/Weapon" preserve="nothing" serialized="true" />
     <type fullname="Sector09.Campaign.CampaignM03/Sector" preserve="nothing" serialized="true" />
     <type fullname="Sector09.Campaign.CampaignM01/AssetAt" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignC02M01/Anchors" preserve="nothing" serialized="true" />
+    <type fullname="Sector09.Campaign.CampaignC02M01/Area" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
@@ -79,6 +84,8 @@
     <type fullname="Unity.Cinemachine.PrioritySettings" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.FreeCamera" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ProbeVolume" preserve="all" />
     <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
     <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
     <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
@@ -88,9 +95,9 @@
     <type fullname="UnityEngine.Rendering.Universal.Tonemapping" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
     <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
@@ -128,6 +135,7 @@
     <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
     <type fullname="UnityEngine.AudioClip" preserve="all" />
     <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioLowPassFilter" preserve="all" />
     <type fullname="UnityEngine.AudioReverbZone" preserve="all" />
     <type fullname="UnityEngine.AudioSource" preserve="all" />
   </assembly>
@@ -136,6 +144,7 @@
     <type fullname="UnityEngine.Cubemap" preserve="all" />
     <type fullname="UnityEngine.GameObject" preserve="all" />
     <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightingSettings" preserve="all" />
     <type fullname="UnityEngine.LightmapSettings" preserve="all" />
     <type fullname="UnityEngine.LightProbes" preserve="all" />
     <type fullname="UnityEngine.LODGroup" preserve="all" />
@@ -144,6 +153,7 @@
     <type fullname="UnityEngine.MeshFilter" preserve="all" />
     <type fullname="UnityEngine.MeshRenderer" preserve="all" />
     <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.ReflectionProbe" preserve="all" />
     <type fullname="UnityEngine.RenderSettings" preserve="all" />
     <type fullname="UnityEngine.Shader" preserve="all" />
     <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
@@ -152,12 +162,13 @@
     <type fullname="UnityEngine.Transform" preserve="all" />
     <type fullname="UnityEngine.Rect" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.ExposedReference`1" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Quaternion" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Matrix4x4" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
@@ -171,6 +182,7 @@
     <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
     <type fullname="UnityEngine.CharacterController" preserve="all" />
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.TerrainModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Terrain" preserve="all" />
@@ -182,5 +194,6 @@
   </assembly>
   <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Font" preserve="all" />
+    <type fullname="UnityEngine.TextMesh" preserve="all" />
   </assembly>
 </linker>
