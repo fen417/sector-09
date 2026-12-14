@@ -1,6 +1,11 @@
 name: Publish Sector 09 WebGL
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sector09-pages.yml'
+      - '.pages-build.json'
 permissions: {}
 concurrency:
   group: pages
